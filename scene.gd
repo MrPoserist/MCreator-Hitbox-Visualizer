@@ -3,21 +3,17 @@ extends Node3D
 @onready var hitbox_anchor: StaticBody3D = $HitboxAnchor
 @onready var model_root: Node3D = $ModelRoot
 
-@onready var min_x: SpinBox = $UI/HBoxContainer/MinValue/X
-@onready var min_y: SpinBox = $UI/HBoxContainer/MinValue/Y
-@onready var min_z: SpinBox = $UI/HBoxContainer/MinValue/Z
-@onready var max_x: SpinBox = $UI/HBoxContainer/MaxValue/X
-@onready var max_y: SpinBox = $UI/HBoxContainer/MaxValue/Y
-@onready var max_z: SpinBox = $UI/HBoxContainer/MaxValue/Z
+@onready var min_x: SpinBox = $UI/HBoxContainer/MinValue/XContainer/Value
+@onready var min_y: SpinBox = $UI/HBoxContainer/MinValue/YContainer/Value
+@onready var min_z: SpinBox = $UI/HBoxContainer/MinValue/ZContainer/Value
+@onready var max_x: SpinBox = $UI/HBoxContainer/MaxValue/XContainer/Value
+@onready var max_y: SpinBox = $UI/HBoxContainer/MaxValue/YContainer/Value
+@onready var max_z: SpinBox = $UI/HBoxContainer/MaxValue/ZContainer/Value
 
 var show_debug_collisions_hint: bool:
 	set(visible):
-		print("Set show_debug_collisions_hint: ", visible)
 		var tree: SceneTree = get_tree()
-		# https://github.com/godotengine/godot-proposals/issues/2072
 		tree.debug_collisions_hint = visible
-		
-		# Traverse tree to call toggle collision visibility
 		var node_stack: Array[Node] = [tree.get_root()]
 		while not node_stack.is_empty():
 			var node: Node = node_stack.pop_back()
@@ -25,10 +21,8 @@ var show_debug_collisions_hint: bool:
 				if   node is CollisionShape2D \
 					or node is CollisionPolygon2D \
 					or node is CollisionObject2D:
-					# queue_redraw on instances of
 					node.queue_redraw()
 				elif node is TileMap:
-					# use visibility mode to force redraw
 					node.collision_visibility_mode = TileMap.VISIBILITY_MODE_FORCE_HIDE
 					node.collision_visibility_mode = TileMap.VISIBILITY_MODE_DEFAULT
 				elif node is RayCast3D \
@@ -40,8 +34,6 @@ var show_debug_collisions_hint: bool:
 					or node is GPUParticlesCollisionHeightField3D \
 					or node is GPUParticlesCollisionSDF3D \
 					or node is GPUParticlesCollisionSphere3D:
-					# remove and re-add the node to the tree to force a redraw
-					# https://github.com/godotengine/godot/blob/26b1fd0d842fa3c2f090ead47e8ea7cd2d6515e1/scene/3d/collision_object_3d.cpp#L39
 					var parent: Node = node.get_parent()
 					if parent:
 						parent.remove_child(node)
@@ -152,3 +144,21 @@ func create_cube(element: Dictionary):
 	else:
 		cube.position = center
 		model_root.add_child(cube)
+
+func _on_minX_copy_button_pressed() -> void:
+	DisplayServer.clipboard_set(str(min_x.value))
+
+func _on_minY_copy_button_pressed() -> void:
+	DisplayServer.clipboard_set(str(min_y.value))
+
+func _on_minZ_copy_button_pressed() -> void:
+	DisplayServer.clipboard_set(str(min_z.value))
+
+func _on_maxX_copy_button_pressed() -> void:
+	DisplayServer.clipboard_set(str(max_x.value))
+
+func _on_maxY_copy_button_pressed() -> void:
+	DisplayServer.clipboard_set(str(max_y.value))
+
+func _on_maxZ_copy_button_pressed() -> void:
+	DisplayServer.clipboard_set(str(max_z.value))
