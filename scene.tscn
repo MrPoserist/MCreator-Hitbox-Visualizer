@@ -3,9 +3,10 @@
 [ext_resource type="Script" uid="uid://c3uw3sy5mnxab" path="res://scene.gd" id="1_ulcgi"]
 [ext_resource type="Script" uid="uid://cansb4wxwf8oh" path="res://camera_anchor.gd" id="2_3253y"]
 [ext_resource type="Script" uid="uid://cuw05v3pum3u" path="res://grid.gd" id="2_nxogm"]
+[ext_resource type="Texture2D" uid="uid://br6gxogtr1vjp" path="res://icon_copy.png" id="4_u3cyc"]
 
 [sub_resource type="Environment" id="Environment_nxogm"]
-background_energy_multiplier = 0.4
+background_energy_multiplier = 0.2
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_xwrsm"]
 
@@ -146,6 +147,27 @@ size = Vector3(0.003, 0.003, 1)
 [sub_resource type="BoxShape3D" id="BoxShape3D_u3cyc"]
 size = Vector3(0.003, 0.003, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m7jmp"]
+content_margin_left = 3.0
+content_margin_top = 3.0
+content_margin_right = 3.0
+content_margin_bottom = 3.0
+bg_color = Color(0.70796657, 0.7079665, 0.7079665, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u3cyc"]
+content_margin_left = 3.0
+content_margin_top = 3.0
+content_margin_right = 3.0
+content_margin_bottom = 3.0
+bg_color = Color(0.48570347, 0.48570353, 0.48570347, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y2354"]
+content_margin_left = 3.0
+content_margin_top = 3.0
+content_margin_right = 3.0
+content_margin_bottom = 3.0
+bg_color = Color(1, 1, 1, 1)
+
 [node name="Scene" type="Node3D" unique_id=144609033]
 script = ExtResource("1_ulcgi")
 
@@ -275,8 +297,8 @@ anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
 offset_left = 10.0
-offset_top = -315.0
-offset_right = 139.0
+offset_top = -240.0
+offset_right = 222.0
 offset_bottom = -9.0
 grow_vertical = 0
 pivot_offset = Vector2(0, 150)
@@ -288,8 +310,8 @@ anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
 offset_left = 17.0
-offset_top = -310.0
-offset_right = 132.0
+offset_top = -234.0
+offset_right = 216.0
 offset_bottom = -16.0
 grow_vertical = 0
 pivot_offset = Vector2(0, 150)
@@ -298,73 +320,171 @@ theme_override_constants/separation = 16
 [node name="MinValue" type="VBoxContainer" parent="UI/HBoxContainer" unique_id=31099701]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="UI/HBoxContainer/MinValue" unique_id=35634962]
+[node name="XContainer" type="HBoxContainer" parent="UI/HBoxContainer/MinValue" unique_id=242679958]
 layout_mode = 2
-theme_override_font_sizes/font_size = 24
-text = "Min:"
 
-[node name="X" type="SpinBox" parent="UI/HBoxContainer/MinValue" unique_id=1152266221]
+[node name="Label" type="Label" parent="UI/HBoxContainer/MinValue/XContainer" unique_id=363891623]
 layout_mode = 2
+text = "Min. X:"
+
+[node name="Value" type="SpinBox" parent="UI/HBoxContainer/MinValue/XContainer" unique_id=1152266221]
+layout_mode = 2
+size_flags_horizontal = 3
 theme_override_constants/buttons_width = 32
 min_value = -1.0
 max_value = 2.0
 step = 0.05
-prefix = "X: "
 
-[node name="Y" type="SpinBox" parent="UI/HBoxContainer/MinValue" unique_id=698823563]
+[node name="CopyButton" type="Button" parent="UI/HBoxContainer/MinValue/XContainer" unique_id=1578540704]
+texture_filter = 1
+custom_minimum_size = Vector2(32, 0)
 layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_m7jmp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_u3cyc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y2354")
+icon = ExtResource("4_u3cyc")
+expand_icon = true
+
+[node name="YContainer" type="HBoxContainer" parent="UI/HBoxContainer/MinValue" unique_id=1329404404]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="UI/HBoxContainer/MinValue/YContainer" unique_id=1972292382]
+layout_mode = 2
+text = "Min. Y:"
+
+[node name="Value" type="SpinBox" parent="UI/HBoxContainer/MinValue/YContainer" unique_id=698823563]
+layout_mode = 2
+size_flags_horizontal = 3
 theme_override_constants/buttons_width = 32
 min_value = -1.0
 max_value = 2.0
 step = 0.05
-prefix = "Y: "
 
-[node name="Z" type="SpinBox" parent="UI/HBoxContainer/MinValue" unique_id=1104263736]
+[node name="CopyButton" type="Button" parent="UI/HBoxContainer/MinValue/YContainer" unique_id=1030535689]
+texture_filter = 1
+custom_minimum_size = Vector2(32, 0)
 layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_m7jmp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_u3cyc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y2354")
+icon = ExtResource("4_u3cyc")
+expand_icon = true
+
+[node name="ZContainer" type="HBoxContainer" parent="UI/HBoxContainer/MinValue" unique_id=1645516739]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="UI/HBoxContainer/MinValue/ZContainer" unique_id=1781791013]
+layout_mode = 2
+text = "Min. Z:"
+
+[node name="Value" type="SpinBox" parent="UI/HBoxContainer/MinValue/ZContainer" unique_id=1104263736]
+layout_mode = 2
+size_flags_horizontal = 3
 theme_override_constants/buttons_width = 32
 min_value = -1.0
 max_value = 2.0
 step = 0.05
-prefix = "Z: "
+
+[node name="CopyButton" type="Button" parent="UI/HBoxContainer/MinValue/ZContainer" unique_id=348922289]
+texture_filter = 1
+custom_minimum_size = Vector2(32, 0)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_m7jmp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_u3cyc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y2354")
+icon = ExtResource("4_u3cyc")
+expand_icon = true
 
 [node name="MaxValue" type="VBoxContainer" parent="UI/HBoxContainer" unique_id=1577978137]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="UI/HBoxContainer/MaxValue" unique_id=189916175]
+[node name="XContainer" type="HBoxContainer" parent="UI/HBoxContainer/MaxValue" unique_id=217647782]
 layout_mode = 2
-theme_override_font_sizes/font_size = 24
-text = "Max:"
 
-[node name="X" type="SpinBox" parent="UI/HBoxContainer/MaxValue" unique_id=503636768]
+[node name="Label" type="Label" parent="UI/HBoxContainer/MaxValue/XContainer" unique_id=639726144]
 layout_mode = 2
+text = "Max. X:"
+
+[node name="Value" type="SpinBox" parent="UI/HBoxContainer/MaxValue/XContainer" unique_id=503636768]
+layout_mode = 2
+size_flags_horizontal = 3
 theme_override_constants/buttons_width = 32
 min_value = -1.0
 max_value = 2.0
 step = 0.05
 value = 1.0
-prefix = "X: "
 
-[node name="Y" type="SpinBox" parent="UI/HBoxContainer/MaxValue" unique_id=1371780800]
+[node name="CopyButton" type="Button" parent="UI/HBoxContainer/MaxValue/XContainer" unique_id=2125733591]
+texture_filter = 1
+custom_minimum_size = Vector2(32, 0)
 layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_m7jmp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_u3cyc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y2354")
+icon = ExtResource("4_u3cyc")
+expand_icon = true
+
+[node name="YContainer" type="HBoxContainer" parent="UI/HBoxContainer/MaxValue" unique_id=1238559322]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="UI/HBoxContainer/MaxValue/YContainer" unique_id=1033495690]
+layout_mode = 2
+text = "Max. Y:"
+
+[node name="Value" type="SpinBox" parent="UI/HBoxContainer/MaxValue/YContainer" unique_id=1371780800]
+layout_mode = 2
+size_flags_horizontal = 3
 theme_override_constants/buttons_width = 32
 min_value = -1.0
 max_value = 2.0
 step = 0.05
 value = 1.0
-prefix = "Y: "
 
-[node name="Z" type="SpinBox" parent="UI/HBoxContainer/MaxValue" unique_id=1402418244]
+[node name="CopyButton" type="Button" parent="UI/HBoxContainer/MaxValue/YContainer" unique_id=1611812407]
+texture_filter = 1
+custom_minimum_size = Vector2(32, 0)
 layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_m7jmp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_u3cyc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y2354")
+icon = ExtResource("4_u3cyc")
+expand_icon = true
+
+[node name="ZContainer" type="HBoxContainer" parent="UI/HBoxContainer/MaxValue" unique_id=742870027]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="UI/HBoxContainer/MaxValue/ZContainer" unique_id=749792271]
+layout_mode = 2
+text = "Max. Z:"
+
+[node name="Value" type="SpinBox" parent="UI/HBoxContainer/MaxValue/ZContainer" unique_id=1402418244]
+layout_mode = 2
+size_flags_horizontal = 3
 theme_override_constants/buttons_width = 32
 min_value = -1.0
 max_value = 2.0
 step = 0.05
 value = 1.0
-prefix = "Z: "
 
-[connection signal="value_changed" from="UI/HBoxContainer/MinValue/X" to="." method="_on_size_value_changed"]
-[connection signal="value_changed" from="UI/HBoxContainer/MinValue/Y" to="." method="_on_size_value_changed"]
-[connection signal="value_changed" from="UI/HBoxContainer/MinValue/Z" to="." method="_on_size_value_changed"]
-[connection signal="value_changed" from="UI/HBoxContainer/MaxValue/X" to="." method="_on_size_value_changed"]
-[connection signal="value_changed" from="UI/HBoxContainer/MaxValue/Y" to="." method="_on_size_value_changed"]
-[connection signal="value_changed" from="UI/HBoxContainer/MaxValue/Z" to="." method="_on_size_value_changed"]
+[node name="CopyButton" type="Button" parent="UI/HBoxContainer/MaxValue/ZContainer" unique_id=1451279690]
+texture_filter = 1
+custom_minimum_size = Vector2(32, 0)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_m7jmp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_u3cyc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y2354")
+icon = ExtResource("4_u3cyc")
+expand_icon = true
+
+[connection signal="value_changed" from="UI/HBoxContainer/MinValue/XContainer/Value" to="." method="_on_size_value_changed"]
+[connection signal="pressed" from="UI/HBoxContainer/MinValue/XContainer/CopyButton" to="." method="_on_minX_copy_button_pressed"]
+[connection signal="value_changed" from="UI/HBoxContainer/MinValue/YContainer/Value" to="." method="_on_size_value_changed"]
+[connection signal="pressed" from="UI/HBoxContainer/MinValue/YContainer/CopyButton" to="." method="_on_minY_copy_button_pressed"]
+[connection signal="value_changed" from="UI/HBoxContainer/MinValue/ZContainer/Value" to="." method="_on_size_value_changed"]
+[connection signal="pressed" from="UI/HBoxContainer/MinValue/ZContainer/CopyButton" to="." method="_on_minZ_copy_button_pressed"]
+[connection signal="value_changed" from="UI/HBoxContainer/MaxValue/XContainer/Value" to="." method="_on_size_value_changed"]
+[connection signal="pressed" from="UI/HBoxContainer/MaxValue/XContainer/CopyButton" to="." method="_on_maxX_copy_button_pressed"]
+[connection signal="value_changed" from="UI/HBoxContainer/MaxValue/YContainer/Value" to="." method="_on_size_value_changed"]
+[connection signal="pressed" from="UI/HBoxContainer/MaxValue/YContainer/CopyButton" to="." method="_on_maxY_copy_button_pressed"]
+[connection signal="value_changed" from="UI/HBoxContainer/MaxValue/ZContainer/Value" to="." method="_on_size_value_changed"]
+[connection signal="pressed" from="UI/HBoxContainer/MaxValue/ZContainer/CopyButton" to="." method="_on_maxZ_copy_button_pressed"]
