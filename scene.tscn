@@ -10,128 +10,128 @@ background_energy_multiplier = 0.2
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_xwrsm"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3253y"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u3cyc"]
 transparency = 1
 shading_mode = 0
 albedo_color = Color(0.835, 0.835, 0.835, 0.6)
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_u3cyc"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_m7jmp"]
 _surfaces = [{
 "aabb": AABB(-0.5, 0, -0.5, 1, 1e-05, 1),
 "format": 34359738369,
-"material": SubResource("StandardMaterial3D_3253y"),
+"material": SubResource("StandardMaterial3D_u3cyc"),
 "primitive": 1,
 "uv_scale": Vector4(0, 0, 0, 0),
 "vertex_count": 68,
 "vertex_data": PackedByteArray("AAAAvwAAAAAAAAC/AAAAvwAAAAAAAAA/AAAAvwAAAAAAAAC/AAAAPwAAAAAAAAC/AADgvgAAAAAAAAC/AADgvgAAAAAAAAA/AAAAvwAAAAAAAOC+AAAAPwAAAAAAAOC+AADAvgAAAAAAAAC/AADAvgAAAAAAAAA/AAAAvwAAAAAAAMC+AAAAPwAAAAAAAMC+AACgvgAAAAAAAAC/AACgvgAAAAAAAAA/AAAAvwAAAAAAAKC+AAAAPwAAAAAAAKC+AACAvgAAAAAAAAC/AACAvgAAAAAAAAA/AAAAvwAAAAAAAIC+AAAAPwAAAAAAAIC+AABAvgAAAAAAAAC/AABAvgAAAAAAAAA/AAAAvwAAAAAAAEC+AAAAPwAAAAAAAEC+AAAAvgAAAAAAAAC/AAAAvgAAAAAAAAA/AAAAvwAAAAAAAAC+AAAAPwAAAAAAAAC+AACAvQAAAAAAAAC/AACAvQAAAAAAAAA/AAAAvwAAAAAAAIC9AAAAPwAAAAAAAIC9AAAAAAAAAAAAAAC/AAAAAAAAAAAAAAA/AAAAvwAAAAAAAAAAAAAAPwAAAAAAAAAAAACAPQAAAAAAAAC/AACAPQAAAAAAAAA/AAAAvwAAAAAAAIA9AAAAPwAAAAAAAIA9AAAAPgAAAAAAAAC/AAAAPgAAAAAAAAA/AAAAvwAAAAAAAAA+AAAAPwAAAAAAAAA+AABAPgAAAAAAAAC/AABAPgAAAAAAAAA/AAAAvwAAAAAAAEA+AAAAPwAAAAAAAEA+AACAPgAAAAAAAAC/AACAPgAAAAAAAAA/AAAAvwAAAAAAAIA+AAAAPwAAAAAAAIA+AACgPgAAAAAAAAC/AACgPgAAAAAAAAA/AAAAvwAAAAAAAKA+AAAAPwAAAAAAAKA+AADAPgAAAAAAAAC/AADAPgAAAAAAAAA/AAAAvwAAAAAAAMA+AAAAPwAAAAAAAMA+AADgPgAAAAAAAAC/AADgPgAAAAAAAAA/AAAAvwAAAAAAAOA+AAAAPwAAAAAAAOA+AAAAPwAAAAAAAAC/AAAAPwAAAAAAAAA/AAAAvwAAAAAAAAA/AAAAPwAAAAAAAAA/")
 }]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m7jmp"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y2354"]
 transparency = 1
 shading_mode = 0
 albedo_color = Color(0.47787958, 0.47788042, 0.47787976, 0.6)
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_y2354"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_ni31j"]
 _surfaces = [{
 "aabb": AABB(-1.5, 0, -1.5, 3, 1e-05, 3),
 "format": 34359738369,
-"material": SubResource("StandardMaterial3D_m7jmp"),
+"material": SubResource("StandardMaterial3D_y2354"),
 "primitive": 1,
 "uv_scale": Vector4(0, 0, 0, 0),
 "vertex_count": 196,
 "vertex_data": PackedByteArray("AADAvwAAAAAAAMC/AADAvwAAAAAAAMA/AADAvwAAAAAAAMC/AADAPwAAAAAAAMC/AAC4vwAAAAAAAMC/AAC4vwAAAAAAAMA/AADAvwAAAAAAALi/AADAPwAAAAAAALi/AACwvwAAAAAAAMC/AACwvwAAAAAAAMA/AADAvwAAAAAAALC/AADAPwAAAAAAALC/AACovwAAAAAAAMC/AACovwAAAAAAAMA/AADAvwAAAAAAAKi/AADAPwAAAAAAAKi/AACgvwAAAAAAAMC/AACgvwAAAAAAAMA/AADAvwAAAAAAAKC/AADAPwAAAAAAAKC/AACYvwAAAAAAAMC/AACYvwAAAAAAAMA/AADAvwAAAAAAAJi/AADAPwAAAAAAAJi/AACQvwAAAAAAAMC/AACQvwAAAAAAAMA/AADAvwAAAAAAAJC/AADAPwAAAAAAAJC/AACIvwAAAAAAAMC/AACIvwAAAAAAAMA/AADAvwAAAAAAAIi/AADAPwAAAAAAAIi/AACAvwAAAAAAAMC/AACAvwAAAAAAAMA/AADAvwAAAAAAAIC/AADAPwAAAAAAAIC/AABwvwAAAAAAAMC/AABwvwAAAAAAAMA/AADAvwAAAAAAAHC/AADAPwAAAAAAAHC/AABgvwAAAAAAAMC/AABgvwAAAAAAAMA/AADAvwAAAAAAAGC/AADAPwAAAAAAAGC/AABQvwAAAAAAAMC/AABQvwAAAAAAAMA/AADAvwAAAAAAAFC/AADAPwAAAAAAAFC/AABAvwAAAAAAAMC/AABAvwAAAAAAAMA/AADAvwAAAAAAAEC/AADAPwAAAAAAAEC/AAAwvwAAAAAAAMC/AAAwvwAAAAAAAMA/AADAvwAAAAAAADC/AADAPwAAAAAAADC/AAAgvwAAAAAAAMC/AAAgvwAAAAAAAMA/AADAvwAAAAAAACC/AADAPwAAAAAAACC/AAAQvwAAAAAAAMC/AAAQvwAAAAAAAMA/AADAvwAAAAAAABC/AADAPwAAAAAAABC/AAAAvwAAAAAAAMC/AAAAvwAAAAAAAMA/AADAvwAAAAAAAAC/AADAPwAAAAAAAAC/AADgvgAAAAAAAMC/AADgvgAAAAAAAMA/AADAvwAAAAAAAOC+AADAPwAAAAAAAOC+AADAvgAAAAAAAMC/AADAvgAAAAAAAMA/AADAvwAAAAAAAMC+AADAPwAAAAAAAMC+AACgvgAAAAAAAMC/AACgvgAAAAAAAMA/AADAvwAAAAAAAKC+AADAPwAAAAAAAKC+AACAvgAAAAAAAMC/AACAvgAAAAAAAMA/AADAvwAAAAAAAIC+AADAPwAAAAAAAIC+AABAvgAAAAAAAMC/AABAvgAAAAAAAMA/AADAvwAAAAAAAEC+AADAPwAAAAAAAEC+AAAAvgAAAAAAAMC/AAAAvgAAAAAAAMA/AADAvwAAAAAAAAC+AADAPwAAAAAAAAC+AACAvQAAAAAAAMC/AACAvQAAAAAAAMA/AADAvwAAAAAAAIC9AADAPwAAAAAAAIC9AAAAAAAAAAAAAMC/AAAAAAAAAAAAAMA/AADAvwAAAAAAAAAAAADAPwAAAAAAAAAAAACAPQAAAAAAAMC/AACAPQAAAAAAAMA/AADAvwAAAAAAAIA9AADAPwAAAAAAAIA9AAAAPgAAAAAAAMC/AAAAPgAAAAAAAMA/AADAvwAAAAAAAAA+AADAPwAAAAAAAAA+AABAPgAAAAAAAMC/AABAPgAAAAAAAMA/AADAvwAAAAAAAEA+AADAPwAAAAAAAEA+AACAPgAAAAAAAMC/AACAPgAAAAAAAMA/AADAvwAAAAAAAIA+AADAPwAAAAAAAIA+AACgPgAAAAAAAMC/AACgPgAAAAAAAMA/AADAvwAAAAAAAKA+AADAPwAAAAAAAKA+AADAPgAAAAAAAMC/AADAPgAAAAAAAMA/AADAvwAAAAAAAMA+AADAPwAAAAAAAMA+AADgPgAAAAAAAMC/AADgPgAAAAAAAMA/AADAvwAAAAAAAOA+AADAPwAAAAAAAOA+AAAAPwAAAAAAAMC/AAAAPwAAAAAAAMA/AADAvwAAAAAAAAA/AADAPwAAAAAAAAA/AAAQPwAAAAAAAMC/AAAQPwAAAAAAAMA/AADAvwAAAAAAABA/AADAPwAAAAAAABA/AAAgPwAAAAAAAMC/AAAgPwAAAAAAAMA/AADAvwAAAAAAACA/AADAPwAAAAAAACA/AAAwPwAAAAAAAMC/AAAwPwAAAAAAAMA/AADAvwAAAAAAADA/AADAPwAAAAAAADA/AABAPwAAAAAAAMC/AABAPwAAAAAAAMA/AADAvwAAAAAAAEA/AADAPwAAAAAAAEA/AABQPwAAAAAAAMC/AABQPwAAAAAAAMA/AADAvwAAAAAAAFA/AADAPwAAAAAAAFA/AABgPwAAAAAAAMC/AABgPwAAAAAAAMA/AADAvwAAAAAAAGA/AADAPwAAAAAAAGA/AABwPwAAAAAAAMC/AABwPwAAAAAAAMA/AADAvwAAAAAAAHA/AADAPwAAAAAAAHA/AACAPwAAAAAAAMC/AACAPwAAAAAAAMA/AADAvwAAAAAAAIA/AADAPwAAAAAAAIA/AACIPwAAAAAAAMC/AACIPwAAAAAAAMA/AADAvwAAAAAAAIg/AADAPwAAAAAAAIg/AACQPwAAAAAAAMC/AACQPwAAAAAAAMA/AADAvwAAAAAAAJA/AADAPwAAAAAAAJA/AACYPwAAAAAAAMC/AACYPwAAAAAAAMA/AADAvwAAAAAAAJg/AADAPwAAAAAAAJg/AACgPwAAAAAAAMC/AACgPwAAAAAAAMA/AADAvwAAAAAAAKA/AADAPwAAAAAAAKA/AACoPwAAAAAAAMC/AACoPwAAAAAAAMA/AADAvwAAAAAAAKg/AADAPwAAAAAAAKg/AACwPwAAAAAAAMC/AACwPwAAAAAAAMA/AADAvwAAAAAAALA/AADAPwAAAAAAALA/AAC4PwAAAAAAAMC/AAC4PwAAAAAAAMA/AADAvwAAAAAAALg/AADAPwAAAAAAALg/AADAPwAAAAAAAMC/AADAPwAAAAAAAMA/AADAvwAAAAAAAMA/AADAPwAAAAAAAMA/")
 }]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ni31j"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xlvrw"]
 transparency = 1
 shading_mode = 0
 albedo_color = Color(0.47787958, 0.47788042, 0.47787976, 0.6)
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_xlvrw"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_73fnb"]
 _surfaces = [{
 "aabb": AABB(-1.512, 0, -1.512, 3.024, 1e-05, 3.024),
 "format": 34359738369,
-"material": SubResource("StandardMaterial3D_ni31j"),
+"material": SubResource("StandardMaterial3D_xlvrw"),
 "primitive": 1,
 "uv_scale": Vector4(0, 0, 0, 0),
 "vertex_count": 8,
 "vertex_data": PackedByteArray("N4nBvwAAAAA3icG/N4nBvwAAAAA3icE/N4nBvwAAAAA3icG/N4nBPwAAAAA3icG/N4nBPwAAAAA3icG/N4nBPwAAAAA3icE/N4nBvwAAAAA3icE/N4nBPwAAAAA3icE/")
 }]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_73fnb"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5juve"]
 transparency = 1
 shading_mode = 0
 albedo_color = Color(0.47787958, 0.47788042, 0.47787976, 0.6)
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_5juve"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_fy5k1"]
 _surfaces = [{
 "aabb": AABB(-1.512, 0, -1.512, 3.024, 1e-05, 3.024),
 "format": 34359738369,
-"material": SubResource("StandardMaterial3D_73fnb"),
+"material": SubResource("StandardMaterial3D_5juve"),
 "primitive": 1,
 "uv_scale": Vector4(0, 0, 0, 0),
 "vertex_count": 8,
 "vertex_data": PackedByteArray("N4nBvwAAAAA3icG/N4nBvwAAAAA3icE/N4nBvwAAAAA3icG/N4nBPwAAAAA3icG/N4nBPwAAAAA3icG/N4nBPwAAAAA3icE/N4nBvwAAAAA3icE/N4nBPwAAAAA3icE/")
 }]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fy5k1"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5c1cw"]
 transparency = 1
 shading_mode = 0
 albedo_color = Color(0.47787958, 0.47788042, 0.47787976, 0.6)
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_5c1cw"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_akxrc"]
 _surfaces = [{
 "aabb": AABB(-1.512, 0, -1.512, 3.024, 1e-05, 3.024),
 "format": 34359738369,
-"material": SubResource("StandardMaterial3D_fy5k1"),
+"material": SubResource("StandardMaterial3D_5c1cw"),
 "primitive": 1,
 "uv_scale": Vector4(0, 0, 0, 0),
 "vertex_count": 8,
 "vertex_data": PackedByteArray("N4nBvwAAAAA3icG/N4nBvwAAAAA3icE/N4nBvwAAAAA3icG/N4nBPwAAAAA3icG/N4nBPwAAAAA3icG/N4nBPwAAAAA3icE/N4nBvwAAAAA3icE/N4nBPwAAAAA3icE/")
 }]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_akxrc"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gu47o"]
 transparency = 1
 shading_mode = 0
 albedo_color = Color(0.47787958, 0.47788042, 0.47787976, 0.6)
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_gu47o"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_8hm71"]
 _surfaces = [{
 "aabb": AABB(-1.512, 0, -1.512, 3.024, 1e-05, 3.024),
 "format": 34359738369,
-"material": SubResource("StandardMaterial3D_akxrc"),
+"material": SubResource("StandardMaterial3D_gu47o"),
 "primitive": 1,
 "uv_scale": Vector4(0, 0, 0, 0),
 "vertex_count": 8,
 "vertex_data": PackedByteArray("N4nBvwAAAAA3icG/N4nBvwAAAAA3icE/N4nBvwAAAAA3icG/N4nBPwAAAAA3icG/N4nBPwAAAAA3icG/N4nBPwAAAAA3icE/N4nBvwAAAAA3icE/N4nBPwAAAAA3icE/")
 }]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8hm71"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_223my"]
 transparency = 1
 shading_mode = 0
 albedo_color = Color(0.47787958, 0.47788042, 0.47787976, 0.6)
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_223my"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_17rhs"]
 _surfaces = [{
 "aabb": AABB(-1.512, 0, -1.512, 3.024, 1e-05, 3.024),
 "format": 34359738369,
-"material": SubResource("StandardMaterial3D_8hm71"),
+"material": SubResource("StandardMaterial3D_223my"),
 "primitive": 1,
 "uv_scale": Vector4(0, 0, 0, 0),
 "vertex_count": 8,
 "vertex_data": PackedByteArray("N4nBvwAAAAA3icG/N4nBvwAAAAA3icE/N4nBvwAAAAA3icG/N4nBPwAAAAA3icG/N4nBPwAAAAA3icG/N4nBPwAAAAA3icE/N4nBvwAAAAA3icE/N4nBPwAAAAA3icE/")
 }]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_17rhs"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8j1ou"]
 transparency = 1
 shading_mode = 0
 albedo_color = Color(0.47787958, 0.47788042, 0.47787976, 0.6)
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_8j1ou"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_o3hm7"]
 _surfaces = [{
 "aabb": AABB(-1.512, 0, -1.512, 3.024, 1e-05, 3.024),
 "format": 34359738369,
-"material": SubResource("StandardMaterial3D_17rhs"),
+"material": SubResource("StandardMaterial3D_8j1ou"),
 "primitive": 1,
 "uv_scale": Vector4(0, 0, 0, 0),
 "vertex_count": 8,
@@ -196,19 +196,19 @@ transform = Transform3D(0.88141775, -0.33366543, -0.33432046, 2.2351742e-08, -0.
 
 [node name="Grid" type="MeshInstance3D" parent="." unique_id=1707271211]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0.5)
-mesh = SubResource("ArrayMesh_u3cyc")
+mesh = SubResource("ArrayMesh_m7jmp")
 script = ExtResource("2_nxogm")
 
 [node name="Grid2" type="MeshInstance3D" parent="." unique_id=652386841]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0.5)
-mesh = SubResource("ArrayMesh_y2354")
+mesh = SubResource("ArrayMesh_ni31j")
 script = ExtResource("2_nxogm")
 grid_size = 48
 color = Color(0.47787958, 0.47788042, 0.47787976, 0.6)
 
 [node name="Grid3" type="MeshInstance3D" parent="." unique_id=2104630269]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.5, 0.5, 2)
-mesh = SubResource("ArrayMesh_xlvrw")
+mesh = SubResource("ArrayMesh_73fnb")
 script = ExtResource("2_nxogm")
 grid_size = 1
 cell_size = 3.024
@@ -216,7 +216,7 @@ color = Color(0.47787958, 0.47788042, 0.47787976, 0.6)
 
 [node name="Grid4" type="MeshInstance3D" parent="." unique_id=1293534137]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.5, 0.5, -1)
-mesh = SubResource("ArrayMesh_5juve")
+mesh = SubResource("ArrayMesh_fy5k1")
 script = ExtResource("2_nxogm")
 grid_size = 1
 cell_size = 3.024
@@ -224,7 +224,7 @@ color = Color(0.47787958, 0.47788042, 0.47787976, 0.6)
 
 [node name="Grid5" type="MeshInstance3D" parent="." unique_id=1603606509]
 transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 2, 0.5, 0.49999994)
-mesh = SubResource("ArrayMesh_5c1cw")
+mesh = SubResource("ArrayMesh_akxrc")
 script = ExtResource("2_nxogm")
 grid_size = 1
 cell_size = 3.024
@@ -232,7 +232,7 @@ color = Color(0.47787958, 0.47788042, 0.47787976, 0.6)
 
 [node name="Grid6" type="MeshInstance3D" parent="." unique_id=876570429]
 transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, -1, 0.5, 0.50000006)
-mesh = SubResource("ArrayMesh_gu47o")
+mesh = SubResource("ArrayMesh_8hm71")
 script = ExtResource("2_nxogm")
 grid_size = 1
 cell_size = 3.024
@@ -240,7 +240,7 @@ color = Color(0.47787958, 0.47788042, 0.47787976, 0.6)
 
 [node name="Grid7" type="MeshInstance3D" parent="." unique_id=1972585653]
 transform = Transform3D(1.9106857e-15, 7.301438e-30, 1, -4.371139e-08, 1, 1.59578e-37, -1, -4.371139e-08, 1.9106855e-15, 0.49999994, 2, 0.49999994)
-mesh = SubResource("ArrayMesh_223my")
+mesh = SubResource("ArrayMesh_17rhs")
 script = ExtResource("2_nxogm")
 grid_size = 1
 cell_size = 3.024
@@ -248,7 +248,7 @@ color = Color(0.47787958, 0.47788042, 0.47787976, 0.6)
 
 [node name="Grid8" type="MeshInstance3D" parent="." unique_id=1186228057]
 transform = Transform3D(1.9106857e-15, 7.301438e-30, 1, -4.371139e-08, 1, 1.59578e-37, -1, -4.371139e-08, 1.9106855e-15, 0.50000006, -1, 0.50000006)
-mesh = SubResource("ArrayMesh_8j1ou")
+mesh = SubResource("ArrayMesh_o3hm7")
 script = ExtResource("2_nxogm")
 grid_size = 1
 cell_size = 3.024
